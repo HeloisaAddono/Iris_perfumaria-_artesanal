@@ -15,6 +15,17 @@
     -----preto: #000;
 }
 
+@font-face {
+    font-family: Brawn Sugar;
+    src: url(./fonts/Brown\ Sugar\ .otf);
+}
+
+@font-face {
+    font-family: Source_Serif_4 ;
+    src: url(./fonts/Source_Serif_4.zip);
+    font-weight: bolder;
+}
+
 body{
 background-color: var(----fundo-site);
 }
@@ -41,7 +52,7 @@ margin: 0 auto;
 }
 
 #logo{
-    width: 155px;
+    width: 175px;
 }
 
 .link{
@@ -68,3 +79,78 @@ margin: 0 auto;
 #menu_botao{
     display: none;
 }
+
+#banner img{
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center;
+display: block;
+}
+
+
+
+.subtitle {
+    text-align: center;        
+ color: #376da7;    
+ font-size: 20px;
+ 
+   
+}
+
+.title {
+     font-family: 'brown sugar', serif;    
+   font-size: 30px;
+    text-align: center;     
+    color: #000; 
+    margin-top: 50px;
+}
+
+.imagens {
+    display: flex;
+    gap: 50px; 
+   margin: 418px;
+    width: 350px;
+
+
+    margin-top: 60px;
+  
+}
+
+.sobre-marca h2 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+    font-weight: 400;
+ font-family: 'brown sugar', serif;  
+ text-align: center;   
+}
+
+
+
+.conteudo {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+
+}
+
+
+.box {
+    width: 280px;
+    text-align: left;
+}
+
+.box h3 {
+    color:#376da7;
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.box p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
