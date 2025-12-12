@@ -221,8 +221,125 @@ header>div.container-flex {
 
 .card:hover {
     transform: translateY(-8px);
+     background: #d4e5f7;
+    color: white;
 }
 
 .card {
     border-radius: 20px;
 }
+
+
+body {
+    background: #fdf7f4;
+    font-family: 'Georgia', serif;
+}
+
+.titulo {
+    font-family: 'Brown Sugar', serif;
+    font-size: 35px;
+    text-align: center;
+    color: #000;
+    margin-top: 200px;
+   
+   
+}
+
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin-top: 60px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+   
+}
+
+.formulario input {
+    width: 280px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #8aa4c1;
+   
+}
+
+.formulario button {
+    width: 120px;
+    padding: 8px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid #8aa4c1;
+    background: transparent;
+    cursor: pointer;
+    transition: .3s;
+  
+}
+
+.formulario button:hover {
+    background: #8aa4c1;
+    color: white;
+}
+
+
+.rodape {
+    background: #b7cde3;
+    padding: 40px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     margin-top: 200px;
+ 
+} 
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: 100px;
+}
+
+.logo-flor {
+    width: 200px;
+}
+
+
+/* -------------------- Responsividade --------------- */
+
+#sombra {
+        background-color: #9D562390;
+        backdrop-filter: blur(10px);
+        z-index: 1;
+        position: fixed;
+        width: 100vw;
+        height: 100vh;
+        right: -101vw;
+        transition: .5s;
+    }
+
+    #menu_botao {
+        display: block;
+        z-index: 1;
+    }
+
+nav.menu {
+        /* height: 100vh; */
+        width: 200px;
+        padding: 0px 30px;
+
+        flex-direction: column;
+        justify-content: space-around;
+        gap: 15px;
+
+        position: fixed;
+        top: 165px;
+        right: -210px;
+        z-index: 1;
+        transition: .5s;
+    }
+
